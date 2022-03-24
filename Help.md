@@ -19,7 +19,7 @@ You have now copied the RSS link.
 # How to set up your personal calendar
 
 To set up your personal calendar simply log in with your credentials at https://www.iwi.hs-karlsruhe.de/intranet/.
-Once you are logged in you should see an option called `Kalendar` on the top menu bar.
-Tap it. Then select `Kalendar` from the sub-menu you are shown.
+Once you are logged in you should see an option called `Kalender` on the top menu bar.
+Tap it. Then select `Kalender` from the sub-menu you are shown.
 On the calendar page switch from `Veranstaltungskalender` to `Pers. Kalenderansicht`.
 Select your group and add all events. There may be multiple pages of events.
