@@ -16,7 +16,8 @@ The app does use third-party services that may collect information used to ident
 
 Link to the privacy policy of third-party service providers used by the app
 
-*   [iwi.hs-karlsruhe.de](https://www.iwi.hs-karlsruhe.de/iwii/info/dataprotection)
+*   [iwi.hs-karlsruhe.de/iwii/REST](https://www.iwi.hs-karlsruhe.de/iwii/info/dataprotection)
+*   [iwi.hs-karlsruhe.de/hskampus-broker/api](https://app.hskampus.de/impressum/)
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 
 **Log Data**
