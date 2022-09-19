@@ -18,6 +18,7 @@ Link to the privacy policy of third-party service providers used by the app
 
 *   [iwi.hs-karlsruhe.de/iwii/REST](https://www.iwi.hs-karlsruhe.de/iwii/info/dataprotection)
 *   [iwi.hs-karlsruhe.de/hskampus-broker/api](https://app.hskampus.de/impressum/)
+*   [kvv.de/tunnelEfaDirect.php](https://www.kvv.de/unternehmen/rechtliche-hinweise/datenschutz.html)
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 
 **Log Data**
